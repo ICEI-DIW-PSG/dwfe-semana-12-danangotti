@@ -1,0 +1,80 @@
+
+/* Variáveis de cores para o site todo pra facilitar*/
+:root {
+    --cor-primaria: #7C3AED;
+    --cor-secundaria: #06B6D4;
+
+    --cor-fundo: #0F172A;
+    --cor-card: #1E293B;
+
+    --cor-texto: #F8FAFC;
+    --cor-texto-secundario: #CBD5E1;
+}
+
+body {
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;   
+    display: flex;
+    min-height: 100vh;
+
+}
+
+h1 {
+    color: var(--cor-primaria);
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+aside {
+    background-color: #312E81;
+
+    width: 250px;
+    padding: 20px;
+
+    color: white;
+
+    min-height: 100vh;
+    
+}
+
+main {
+    padding: 20px;
+}
+
+.card {
+width: 250px;
+background-color: #1E293B;
+
+border-radius: 12px;
+
+padding: 15px;
+margin: 10px;
+}
+
+#listaFuncionarios {
+display: flex;
+flex-wrap: wrap;
+gap: 15px;
+
+  margin-top: 30px;
+}
+
+.card h3 {
+    text-align: center;
+    color: #7C3AED;
+    margin-bottom: 20px;
+}
+
+input {
+    height: 30px;
+    font-size: 16px;
+}
+
+button {
+    height: 40px;
+    font-size: 16px;
+}
+
