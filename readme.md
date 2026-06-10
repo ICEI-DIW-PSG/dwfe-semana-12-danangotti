@@ -5,11 +5,11 @@ Nesta atividade, vamos desenvolver um sistema simples de cadastro de funcionári
 
 ## Informações Gerais
 
-- Nome:
-- Matricula:
+- Nome: Dan Lucca Angotti Duarte
+- Matricula: 913159
 
 ## Prints do trabalho
 
-<<  COLOQUE A IMAGEM - CARDS DE PELO MENOS 5 FUNCIONÁRIOS CADASTRADOS - AQUI >>
+<< CARDS DE PELO MENOS 5 FUNCIONÁRIOS CADASTRADOS - ![alt text](image-1.png) >>
 
-<<  COLOQUE A IMAGEM - LOCALSTORAGE NO NAVEGADOR - AQUI >>
+<< LOCALSTORAGE NO NAVEGADOR - ![alt text](image.png) >>
